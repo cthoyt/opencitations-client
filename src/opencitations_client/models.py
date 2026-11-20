@@ -27,8 +27,8 @@ class Citation(BaseModel):
     """Wraps the results from a citation."""
 
     reference: Reference
-    citing: list[Reference] = Field(...)
-    cited: list[Reference] = Field(...)
+    citing: list[Reference]
+    cited: list[Reference]
     creation: datetime.date | None = None
     timespan: datetime.timedelta | None = None
     journal_self_citation: bool | None = None
